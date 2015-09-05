@@ -1,5 +1,5 @@
- <h1>FileSystem
-<h2>This system allows you to calculate the number of files of specific sizes.
+ <h1>FileSystem</h1>
+This system allows you to calculate the number of files of specific sizes.
 You can move freely in folders on the computer that is running the project.
 The project worked possible errors in the unavailability devices.
 <h3>Start.
